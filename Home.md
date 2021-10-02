@@ -1,7 +1,4 @@
-# Month class
-
-![Logo](LOGO.png)
-
+# 📅 Month class
 
 The `Month` class manages the information of a month from given date, such as number of weeks, number of work days, number of weekend.
 
@@ -41,28 +38,25 @@ const month = new Month();
 const month = new Month({
   current: new Date(2021, 0, 15),
   weekend: 0,
-  datebook: [
-    {
-      date: '2021-01-20',
-      title: "Mom's birthday",
-      description: "Don't forget to buy a gift",
-      type: 'event',
-      holiday: true,
-    },
-    {
-      date: '2021-01-10',
-      title: 'Send final sales report',
-      description: "Don't forget to attach graphics",
-      type: 'task',
-      holiday: true,
-    },
-      date: new Date(2021, 0, 15).toISOString(),
-      title: 'Rick and morty season finale',
-      description: "Don't forget to order pizza",
-      type: 'task',
-      holiday: true,
-    }
-  ],
+  datebook: [{
+    date: '2021-01-20',
+    title: "Mom's birthday",
+    description: "Don't forget to buy a gift",
+    type: 'event',
+    holiday: true,
+  },{
+    date: '2021-01-10',
+    title: 'Send final sales report',
+    description: "Don't forget to attach graphics",
+    type: 'task',
+    holiday: true,
+  },{
+    date: new Date(2021, 0, 15).toISOString(),
+    title: 'Rick and morty season finale',
+    description: "Don't forget to order pizza",
+    type: 'task',
+    holiday: true,
+  }],
 });
 ```
 
@@ -265,7 +259,6 @@ const datebook = [{
   type: 'task',
   holiday: true,
 }];
-
 ```
 
 ### Type `Planner`
@@ -477,4 +470,3 @@ Properties:
 | `elapsed`    | `number` | Month's elapsed work days.              |
 | `remaining`  | `number` | Month's remaining work days.            |
 | `percentage` | `number` | Month's percentage remaining work days. |
-
