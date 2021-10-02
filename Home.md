@@ -178,15 +178,13 @@ Throws:
 ```javascript
 const month = new Month();
 
-month.addDatebook([
-  {
-    date: '2021-01-10',
-    title: 'Send final sales report',
-    description: "Don't forget to attach graphics",
-    type: 'task',
-    holiday: true,
-  },
-]);
+month.addDatebook([{
+  date: '2021-01-10',
+  title: 'Send final sales report',
+  description: "Don't forget to attach graphics",
+  type: 'task',
+  holiday: true,
+}]);
 ```
 
 ## Type Definitions
