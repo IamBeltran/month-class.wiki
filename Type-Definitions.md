@@ -1,5 +1,3 @@
-# Type Definitions
-
 ## Type `WeekendOption`
 
 - Type: `number|string`
