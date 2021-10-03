@@ -16,12 +16,12 @@ The `options.datebook` value must be an object `array`, that represents a collec
 
 Parameters Description:
 
-| Name               | Type            | Attributes                | Description                                                                |
-|--------------------|-----------------|---------------------------|----------------------------------------------------------------------------|
-| `options`          | `object`        | `[optional]`              | Month class options.                                                       |
-| `options.current`  | `Date`          | `[optional = new Date()]` | Current date of month.                                                     |
-| `options.weekend`  | `WeekendOption` | `[optional = 0]`          | Option to specify weekends. [See Weekend option](#Type-WeekendOption).     |
-| `options.datebook` | `Datebook`      | `[optional = []]`         | Scheduled activities of the month. [See Datebook option](#Type-Datebook).  |
+| Name               | Type            | Attributes                | Description                                                                                                                              |
+|--------------------|-----------------|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| `options`          | `object`        | `[optional]`              | Month class options.                                                                                                                     |
+| `options.current`  | `Date`          | `[optional = new Date()]` | Current date of month.                                                                                                                   |
+| `options.weekend`  | `WeekendOption` | `[optional = 0]`          | Option to specify weekends. [See Weekend option](https://github.com/IamBeltran/month-class/wiki/Type-Definitions#Type-WeekendOption).    |
+| `options.datebook` | `Datebook`      | `[optional = []]`         | Scheduled activities of the month. [See Datebook option](https://github.com/IamBeltran/month-class/wiki/Type-Definitions#Type-Datebook). |
 
 Throws:
 
@@ -104,7 +104,7 @@ Its value is like `Date.prototype.getMonth()`.
 
 ### planner
 
-- Type `Planner` [See Planner](#Type-Planner)
+- Type `Planner` [See Planner](https://github.com/IamBeltran/month-class/wiki/Type-Definitions#Type-Planner)
 
 Description: Collection of activities of the month, organized by type.
 
@@ -136,7 +136,7 @@ A number `array` that value of elements is like a `Date.prototype.getDate()`.
 
 ### days
 
-- Type `Days` [See Days](#Type-Days)
+- Type `Days` [See Days](https://github.com/IamBeltran/month-class/wiki/Type-Definitions#Type-Days)
 
 Description: The details of the days of the month, a collection of information about all the days of the month.
 
@@ -144,7 +144,7 @@ An object `array`, every array element contains information about a day of the m
 
 ### summary
 
-- Type `Sumary` [See Sumary](#Type-Sumary)
+- Type `Sumary` [See Sumary](https://github.com/IamBeltran/month-class/wiki/Type-Definitions#Type-Sumary)
 
 Description: Summary of the month with information on weeks, working days and dates.
 
@@ -158,9 +158,9 @@ The datebook value must be an object array, that represents a collection of sche
 
 Parameters Description:
 
-| Name        | Type        | Attributes        | Description                                                               |
-|-------------|-------------|-------------------|---------------------------------------------------------------------------|
-| `datebook`  | `Datebook`  |                   | Scheduled activities of the month. [See Datebook option](#Type-Datebook). |
+| Name       | Type       | Attributes | Description                                                                                                                              |
+|------------|------------|------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| `datebook` | `Datebook` |            | Scheduled activities of the month. [See Datebook option](https://github.com/IamBeltran/month-class/wiki/Type-Definitions#Type-Datebook). |
 
 Throws:
 
